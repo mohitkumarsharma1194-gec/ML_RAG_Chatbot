@@ -1,0 +1,32 @@
+# Environment variables and API keys
+.env
+.env.*
+*.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local ML models (prevents GitHub 100 MB file-size push errors)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ChromaDB database
+chroma_db/
+
+# Temporary files
+temp_download/
+
+# IDE and OS files
+.vscode/
+Thumbs.db
+
+# Optional: remove the # below if your Data/ folder is large or contains private files
+Data
